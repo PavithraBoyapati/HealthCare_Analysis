@@ -8,7 +8,7 @@ The analysis helps uncover trends related to age, gender, medical conditions, SM
 ---
 
 ## 📊 Dataset Description
-The dataset contains **110,000+ medical appointment records** with the following key attributes:
+The dataset contains medical appointment records** with the following key attributes:
 
 - PatientID  
 - AppointmentID  
